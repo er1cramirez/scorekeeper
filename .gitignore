@@ -1,0 +1,5 @@
+__pycache__/
+static/
+venv/
+simulate_tournament.py
+*.db
