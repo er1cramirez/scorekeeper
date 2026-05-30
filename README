@@ -5,3 +5,21 @@ Sistema local (sin internet) para gestionar un torneo de robots que juegan fútb
 - `📱 /display/score` — Tablet árbitro (registro de goles, faltas, control del match)
 - `⚙️ /admin` — Panel administrador (equipos, calendario, alianzas, playoffs)
 - `🏆 /display/rankings` — Rankings y bracket (pantalla pública)
+
+
+## Instalación/ejecución
+1. Clonar el repositorio o descargar desde GitHub
+2. Navegar a la carpeta del proyecto
+3. El script start.sh se encarcara de instalar dependencias(si es necesario) y ejecutar el servidor
+### MacOS/Linux
+```bash
+bash start.sh
+```
+### Windows
+Puedes hacer doble clic en `start.bat` o ejecutarlo desde la terminal de comandos:
+```cmd
+start.bat
+```
+
+### Requisitos
+- Tener Python instalado
